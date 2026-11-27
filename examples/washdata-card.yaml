@@ -1,0 +1,11 @@
+type: custom:ha-washdata-card
+entity: sensor.washing_machine_state
+name: Washing machine
+wd_show_controls: false
+wd_show_profiles: false
+wd_program: sensor.washing_machine_program
+wd_phase: sensor.washing_machine_phase
+detail_builtin_settings:
+  "1":
+    hide: false
+    align: center
